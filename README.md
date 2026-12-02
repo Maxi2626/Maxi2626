@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://maxipilla.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F2742?logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/maximiliano-gabriel-pilla/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2" alt="LinkedIn"></a>
   <a href="mailto:mg.pilla.13@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -13,6 +14,8 @@
 ## Sobre mí
 
 Estudio la Tecnicatura Superior en Desarrollo de Software. Me interesa construir aplicaciones web que resuelvan problemas concretos de gestión de información y automatizar las tareas repetitivas para que nadie tenga que hacerlas a mano.
+
+Mirá mis proyectos con capturas y demos en mi **[portfolio](https://maxipilla.vercel.app/)**.
 
 **Problemas que sé resolver**
 
@@ -59,5 +62,6 @@ Proyecto en equipo con Martin Arevalo.
 
 ## Contacto
 
+- Portfolio: [maxipilla.vercel.app](https://maxipilla.vercel.app/)
 - LinkedIn: [www.linkedin.com/in/maximiliano-gabriel-pilla](https://www.linkedin.com/in/maximiliano-gabriel-pilla/)
 - Email: mg.pilla.13@gmail.com
